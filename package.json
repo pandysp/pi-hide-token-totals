@@ -1,0 +1,49 @@
+{
+	"name": "pi-hide-token-totals",
+	"version": "0.1.0",
+	"description": "Hides the four token totals (↑ ↓ R W) in pi's footer and leaves the rest of pi's own footer as it is",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/pandysp/pi-hide-token-totals.git"
+	},
+	"keywords": [
+		"pi-package",
+		"pi",
+		"extension",
+		"footer"
+	],
+	"license": "MIT",
+	"type": "module",
+	"files": [
+		"index.ts",
+		"CHANGELOG.md"
+	],
+	"pi": {
+		"extensions": [
+			"./index.ts"
+		]
+	},
+	"scripts": {
+		"check": "tsc",
+		"test": "vitest run"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": ">=1.10.0",
+		"@earendil-works/pi-tui": ">=1.10.0"
+	},
+	"peerDependenciesMeta": {
+		"@earendil-works/pi-coding-agent": {
+			"optional": true
+		},
+		"@earendil-works/pi-tui": {
+			"optional": true
+		}
+	},
+	"devDependencies": {
+		"@earendil-works/pi-coding-agent": "^1.12.0",
+		"@earendil-works/pi-tui": "^1.12.0",
+		"@types/node": "^22",
+		"typescript": "^5.7",
+		"vitest": "^4.1.12"
+	}
+}
